@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mehboob Caterers | Royal Indian Luxury</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        maroon: '#4A0404',
+                        gold: '#D4AF37',
+                        black: '#0F0F0F',
+                        cream: '#FDF5E6',
+                        darkgray: '#1A1A1A'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom CSS for elements Tailwind can't easily reach -->
+    <style> 
+
+        body {
+            background-color: #0F0F0F;
+            color: #FDF5E6;
+            overflow-x: hidden;
+        }
+
+        /* Custom Range Slider Styling */
+        input[type=range] {
+            width: 100%;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #D4AF37;
+            cursor: pointer;
+            margin-top: -8px;
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 4px;
+            cursor: pointer;
+            background: #333;
+            border-radius: 2px;
+        }
+        
+        /* Selection Color */
+        ::selection {
+            background: #D4AF37;
+            color: #4A0404;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b border-transparent py-4 px-6 md:px-12 flex justify-between items-center">
+        <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-maroon border border-gold rounded-full flex items-center justify-center text-gold font-serif font-bold text-xl">M</div>
+            <div>
+                <h1 class="font-serif text-lg tracking-widest text-gold">MEHBOOB</h1>
+                <p class="text-[10px] tracking-wider opacity-70 uppercase">Caterers • Est. 1979</p>
+            </div>
+        </div>
+        <div class="hidden md:flex gap-8 text-sm uppercase tracking-widest font-sans">
+            <a href="#heritage" class="hover:text-gold transition-colors duration-300">Heritage</a>
+            <a href="#services" class="hover:text-gold transition-colors duration-300">Services</a>
+            <a href="#contact" class="hover:text-gold transition-colors duration-300">Plan Event</a>
+        </div>
+        <a href="https://wa.me/919032641640" class="md:hidden text-gold">
+           <i data-lucide="phone"></i>
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative w-full h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-black/60 z-10"></div>
+            <img id="hero-img" src="./img/hero.jpg" alt="Royal Feast" class="w-full h-full object-cover scale-125 origin-center">
+        </div>
+        
+        <div class="relative z-20 text-center px-4 max-w-4xl mx-auto">
+            <div id="hero-text">
+                <h2 class="hero-line text-gold text-lg md:text-xl uppercase tracking-[0.3em] mb-4 font-sans">Royal Indian Luxury</h2>
+                <h1 class="hero-line font-serif text-5xl md:text-7xl lg:text-8xl text-white mb-6 leading-tight">
+                    Culinary <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-gold to-cream">Masterpieces</span>
+                </h1>
+                <p class="hero-line max-w-xl mx-auto text-gray-300 text-lg mb-10 font-light italic font-serif">
+                    "Make Your Special Moments Delicious and Memorable"
+                </p>
+                <div class="hero-line flex justify-center">
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="magnetic-btn relative inline-flex items-center justify-center px-10 py-4 overflow-hidden font-serif tracking-wider transition-all duration-300 border border-gold hover:bg-gold hover:text-black text-gold group">
+                        <span class="relative z-10">Book A Consultation</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Heritage Section -->
+    <section id="heritage" class="py-24 px-6 md:px-20 relative bg-black">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="fade-up relative">
+                <div class="absolute -top-4 -left-4 w-full h-full border border-gold opacity-30"></div>
+                <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b" alt="Heritage Service" class="relative z-10 grayscale hover:grayscale-0 transition-all duration-700 w-full object-cover h-[500px]">
+            </div>
+            <div class="fade-up">
+                <span class="text-gold text-sm uppercase tracking-widest block mb-2 font-sans">Since 1979</span>
+                <h2 class="font-serif text-4xl md:text-5xl mb-6 text-cream">A Legacy of <span class="text-maroon bg-gold px-2 italic">Taste</span></h2>
+                <p class="text-gray-400 mb-6 leading-relaxed font-sans">
+                    For over four decades, Mehboob Caterers has been synonymous with culinary excellence. We undertake all party and function orders, transforming small family gatherings into grand celebrations.
+                </p>
+                <ul class="space-y-4 mb-8 font-sans text-sm">
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="star" class="text-gold w-4 h-4 fill-gold"></i>
+                        <span>Tasty, Fresh & Hygienic Preparation</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="clock" class="text-gold w-4 h-4"></i>
+                        <span>On-Time Delivery & Smooth Service</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i data-lucide="smile" class="text-gold w-4 h-4"></i>
+                        <span>Friendly, Professional Staff</span>
+                    </li>
+                </ul>
+                <div class="p-6 border border-maroon bg-maroon/10">
+                    <h3 class="font-serif text-xl text-gold mb-2">Ideal For:</h3>
+                    <p class="text-sm text-gray-300 font-sans">Weddings • Engagements • Corporate Events • Family Functions • Private Dinners</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Divider -->
+    <div class="w-full flex justify-center py-12 bg-black">
+        <div class="gold-line h-[1px] bg-gold opacity-50 w-0 max-w-4xl mx-auto"></div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 px-6 relative bg-[#151515]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 fade-up">
+                <h2 class="font-serif text-4xl md:text-5xl mb-4 text-cream">Our Services</h2>
+                <p class="text-gray-400 font-sans">Customised to perfection for every palate</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="fade-up group relative overflow-hidden h-96 border border-[#333] hover:border-gold transition-colors duration-500 cursor-pointer">
+                    <div class="absolute inset-0 bg-black/60 group-hover:bg-black/40 transition-all duration-500 z-10"></div>
+                    <img src="./img/cuisine.jpg" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-8 z-20">
+                        <i data-lucide="utensils" class="text-gold w-10 h-10 mb-4"></i>
+                        <h3 class="font-serif text-2xl mb-2 text-cream">Multi-Cuisine</h3>
+                        <p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-500 font-sans">
+                            Indian, Continental, and Chinese selections prepared with premium quality ingredients.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="fade-up group relative overflow-hidden h-96 border border-[#333] hover:border-gold transition-colors duration-500 md:-mt-8 cursor-pointer">
+                    <div class="absolute inset-0 bg-black/60 group-hover:bg-black/40 transition-all duration-500 z-10"></div>
+                    <img src="./img/stall.jpg" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-8 z-20">
+                        <i data-lucide="users" class="text-gold w-10 h-10 mb-4"></i>
+                        <h3 class="font-serif text-2xl mb-2 text-cream">Live Stations</h3>
+                        <p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-500 font-sans">
+                            Interactive counters that add flair to your event. Buffet or plated options available.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="fade-up group relative overflow-hidden h-96 border border-[#333] hover:border-gold transition-colors duration-500 cursor-pointer">
+                    <div class="absolute inset-0 bg-black/60 group-hover:bg-black/40 transition-all duration-500 z-10"></div>
+                    <img src="./img/menu.jpg" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-8 z-20">
+                        <i data-lucide="calendar" class="text-gold w-10 h-10 mb-4"></i>
+                        <h3 class="font-serif text-2xl mb-2 text-cream">Custom Menu</h3>
+                        <p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-500 font-sans">
+                            Tailored Vegetarian & Non-Vegetarian planning for every budget and taste.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator & Booking Section -->
+    <section id="contact" class="py-24 px-6 relative bg-maroon">
+        <div class="max-w-5xl mx-auto bg-black p-8 md:p-16 border border-gold shadow-2xl relative fade-up">
+            <!-- Decorative Corners -->
+            <div class="absolute top-4 left-4 w-16 h-16 border-t border-l border-gold"></div>
+            <div class="absolute bottom-4 right-4 w-16 h-16 border-b border-r border-gold"></div>
+
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-4xl text-gold mb-2">Plan Your Feast</h2>
+                <p class="text-gray-400 font-sans">Get an estimated quote or book a consultation</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 font-sans">
+                <!-- Calculator -->
+                <div class="space-y-8">
+                    <h3 class="font-serif text-xl mb-4 text-white">Guest Estimator</h3>
+                    
+                    <div class="space-y-4">
+                        <label class="text-xs uppercase tracking-widest text-gold block">Number of Guests: <span id="guest-display" class="text-white text-base ml-2">100</span></label>
+                        <input id="guest-input" type="range" min="50" max="1000" step="10" value="100">
+                        <div class="flex justify-between text-xs text-gray-500">
+                            <span>50</span>
+                            <span>1000+</span>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs uppercase tracking-widest text-gold">Budget Per Plate (₹)</label>
+                        <input id="price-input" type="number" placeholder="e.g. 500" class="w-full bg-darkgray border border-gray-700 focus:border-gold text-white p-3 outline-none transition-colors">
+                    </div>
+
+                    <div class="bg-darkgray p-6 border-l-2 border-gold">
+                        <p class="text-sm text-gray-400 mb-1">Estimated Total:</p>
+                        <p id="total-display" class="text-3xl font-serif text-gold">₹ 0</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <form class="space-y-4">
+                    <div class="grid grid-cols-2 gap-4">
+                        <input type="text" placeholder="Name" class="w-full bg-darkgray border border-gray-700 focus:border-gold text-white p-3 outline-none">
+                        <input type="tel" placeholder="Phone" class="w-full bg-darkgray border border-gray-700 focus:border-gold text-white p-3 outline-none">
+                    </div>
+                    <input type="email" placeholder="Email" class="w-full bg-darkgray border border-gray-700 focus:border-gold text-white p-3 outline-none">
+                    <select class="w-full bg-darkgray border border-gray-700 focus:border-gold text-gray-400 p-3 outline-none">
+                        <option>Select Event Type</option>
+                        <option>Wedding</option>
+                        <option>Birthday</option>
+                        <option>Corporate</option>
+                        <option>Private Party</option>
+                    </select>
+                    <button type="button" class="magnetic-btn w-full mt-4 border border-gold text-gold py-3 px-6 hover:bg-gold hover:text-black transition-colors duration-300 font-serif tracking-wider">
+                        Send Inquiry
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-16 px-6 border-t border-[#333] font-sans">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center md:items-start gap-8 text-center md:text-left">
+            <div>
+                <h2 class="font-serif text-2xl text-gold mb-4">MEHBOOB CATERERS</h2>
+                <p class="text-gray-500 text-sm max-w-xs leading-relaxed">
+                    We create culinary experiences that linger in memory. 
+                    Serving excellence in Hyderabad and beyond since 1979.
+                </p>
+            </div>
+            
+            <div class="space-y-4">
+                <h3 class="text-gold text-sm uppercase tracking-widest">Contact Us</h3>
+                <div class="flex items-center gap-2 text-gray-400 justify-center md:justify-start">
+                    <i data-lucide="phone" class="w-4 h-4"></i>
+                    <span>+91 9032641640 | 7842252234</span>
+                </div>
+                <div class="flex items-center gap-2 text-gray-400 justify-center md:justify-start">
+                    <i data-lucide="mail" class="w-4 h-4"></i>
+                    <span>mehboobcaters1979@gmail.com</span>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-2">
+                <h3 class="text-gold text-sm uppercase tracking-widest mb-2">Social</h3>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors">Instagram</a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors">Facebook</a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors">WhatsApp</a>
+            </div>
+        </div>
+        <div class="text-center text-gray-700 text-xs mt-16 border-t border-[#222] pt-8">
+            © 2026 Mehboob Caterers. All Rights Reserved. <br> <br>
+             Design & Developed By MD ABDALLAH KHAN 
+        </div> 
+
+         
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919032641640" target="_blank" class="fixed bottom-8 right-8 bg-[#25D366] p-4 rounded-full shadow-lg z-50 hover:scale-110 transition-transform cursor-pointer flex items-center justify-center">
+        <i data-lucide="phone" class="text-white fill-white"></i>
+    </a>
+
+    <!-- GSAP Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Main Logic -->
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Register ScrollTrigger
+        gsap.registerPlugin(ScrollTrigger);
+
+        // --- 1. Navbar Glass Effect ---
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                gsap.to(navbar, { backgroundColor: "rgba(15, 15, 15, 0.9)", backdropFilter: "blur(10px)", borderColor: "#D4AF37", duration: 0.3 });
+            } else {
+                gsap.to(navbar, { backgroundColor: "transparent", backdropFilter: "blur(0px)", borderColor: "transparent", duration: 0.3 });
+            }
+        });
+
+        // --- 2. Hero Animations ---
+        const tl = gsap.timeline();
+        tl.to("#hero-img", { scale: 1, duration: 2.5, ease: "power2.out" })
+          .from(".hero-line", { y: 100, opacity: 0, rotateX: -20, stagger: 0.15, duration: 1.2, ease: "power4.out" }, "-=2");
+
+        // --- 3. Fade Up Sections ---
+        gsap.utils.toArray('.fade-up').forEach(element => {
+            gsap.fromTo(element, 
+                { y: 50, opacity: 0 },
+                {
+                    y: 0, 
+                    opacity: 1, 
+                    duration: 1, 
+                    ease: "power3.out",
+                    scrollTrigger: {
+                        trigger: element,
+                        start: "top 80%",
+                    }
+                }
+            );
+        });
+
+        // --- 4. Gold Divider Animation ---
+        gsap.to(".gold-line", {
+            width: "100%",
+            duration: 1.5,
+            ease: "power3.out",
+            scrollTrigger: {
+                trigger: ".gold-line",
+                start: "top 85%",
+            }
+        });
+
+        // --- 5. Magnetic Buttons ---
+        const buttons = document.querySelectorAll('.magnetic-btn');
+        
+        buttons.forEach(btn => {
+            btn.addEventListener('mousemove', (e) => {
+                const rect = btn.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width / 2;
+                const y = e.clientY - rect.top - rect.height / 2;
+                
+                gsap.to(btn, { x: x * 0.3, y: y * 0.3, duration: 0.3, ease: 'power2.out' });
+            });
+
+            btn.addEventListener('mouseleave', () => {
+                gsap.to(btn, { x: 0, y: 0, duration: 0.5, ease: 'elastic.out(1, 0.3)' });
+            });
+        });
+
+        // --- 6. Calculator Logic ---
+        const guestInput = document.getElementById('guest-input');
+        const priceInput = document.getElementById('price-input');
+        const guestDisplay = document.getElementById('guest-display');
+        const totalDisplay = document.getElementById('total-display');
+
+        function calculateTotal() {
+            const guests = parseInt(guestInput.value);
+            const price = parseInt(priceInput.value) || 0;
+            const total = guests * price;
+            
+            guestDisplay.textContent = guests;
+            totalDisplay.textContent = '₹ ' + total.toLocaleString();
+        }
+
+        guestInput.addEventListener('input', calculateTotal);
+        priceInput.addEventListener('input', calculateTotal);
+
+    </script>
+</body>
+</html>
